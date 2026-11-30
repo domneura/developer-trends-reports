@@ -1,0 +1,61 @@
+# GitHub Research report
+
+- **Mode:** emerging
+- **Generated:** 2026-11-30T13:58:20.355Z
+- **Repositories analyzed:** 20
+- **GitHub source 1:** https://github.com/search?q=created%3A%3E2026-11-23+stars%3A%3E%3D20+fork%3Afalse&type=repositories
+- **GitHub source 2:** https://github.com/search?q=created%3A%3E2026-11-23+stars%3A%3E%3D20+fork%3Afalse&type=repositories&p=2
+
+## Summary
+
+This 7-day snapshot includes 20 unique repositories with 19 newly observed entries, showing a diverse range of software developments. The most represented language is C# with 5 repositories. Notable repositories include trustno1-coder/VIctory-NVIDIA with 10,309 stars, nexu-io/opengame with 3,995 stars, and alesha-pro/llm.asm with 3,985 stars. Other significant repositories involve compatibility layers for gaming and tools for system customization and media handling. The overlap with prior datasets is minimal, with fxceless/victory-fork being the only repository present in both current and previous snapshots.
+
+## Key themes
+
+### Windows Customization and Tools
+
+Several repositories focus on enhancing and customizing the Windows operating system, showcasing ongoing interest in personalization and utility enhancements. Examples include Leaf82770/windows-mica-backdrop-customizer, which offers customization for Mica and Acrylic effects, and riveran0226/windows-explorer-blur-mica, which enhances Windows Explorer with blur and transparency effects.
+
+### Game Compatibility and Porting
+
+Repositories like trustno1-coder/VIctory-NVIDIA and ZigZagBoi1/ScarlettPort suggest a strong interest in game compatibility and porting, particularly focused on bringing console games to PC platforms. These projects highlight community efforts to enhance playability and performance on accessible hardware.
+
+## Notable repositories
+
+- **trustno1-coder/VIctory-NVIDIA**. Leading the current set with 10,309 stars, indicating significant interest in compatibility layer development for RTX cards.
+- **nexu-io/opengame**. With 3,995 stars, this project reflects interest in AI-assisted game development, highlighting its innovative approach.
+- **alesha-pro/llm.asm**. Achieved 3,985 stars and represents notable interest in assembly language applications for machine learning and OS development.
+- **fxceless/victory-fork**. The only overlapping repository with previous data, showing consistent engagement with Xbox Series to Windows rendering and running.
+
+## Historical comparison
+
+A previous snapshot from 2026-11-26 contains 20 repositories. 1 of the 20 current repositories also appeared there; 19 are newly present in the current set and 19 from the previous set are absent. The snapshots are approximately 4.2 days apart.
+
+- **fxceless/victory-fork star count changed from 3,175 to 3,397**. Observed change of +222 stars between the previous and current snapshots.
+- **19 repositories are newly present in the current snapshot**. Current-only repositories: trustno1-coder/VIctory-NVIDIA, nexu-io/opengame, alesha-pro/llm.asm, Reukix/Reloc, gary23w/f-ck_data_brokers, Leaf82770/windows-mica-backdrop-customizer, quartzdev666/windows-pdf-editor, ZigZagBoi1/ScarlettPort, hollow-445/windows-keyboard-manager, Quill400/windows-image-viewer, mist-8659/windows-mouse-keyboard-sharing-kvm, riveran0226/windows-explorer-blur-mica, flint63-code/gitdesk-windows, nocta1554/windows-video-downloader-gui, sol1560/Captae, Loris-593/notebook-fan-control-windows, leaf7684/windows-modern-media-player, Ash793318/windows-hardware-monitor, Red2076-arch/waifu2x-image-upscaler-windows.
+- **19 repositories from the previous snapshot are absent from the current set**. Previous-only repositories: Marvisak/VIctory, xcl-dev/xcl, 4lwayz/portwatch-vi, EL4CTEO/fast-anything, AFK-surf/xnulinux, ubiquitarianism/leonida, R0Y00/Xbox2Windows, os6/nospeaker, omonkeyz/xbox-emulator, Belobug/VIctory-Belobug-AMD, crhywun/g1-acq, avatarmanz/VIctory-7900XTX, leanprover-community/riemann-hypothesis, Avaneesh-Inamdar/Stream-Tube-Desktop, Indigo-0167/universal-game-mod-manager, Umbra9179/clipboard-history-manager-windows, qianyiai/kurocat, deterministic-machines/deslop-please, zero5122/offline-file-converter-windows.
+
+## Repositories
+
+| Repository | Description | Language | Topics | Stars | Forks |
+| --- | --- | --- | --- | ---: | ---: |
+| [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DL… | Rust | rust, nvidia, directx-12, compatibility-layer, dlss, frame-generation | 10,309 | 3,100 |
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) | The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D &amp; mini-games to Tap... | TypeScript | threejs, game-engine, unity, mcp, game-development, unreal-engine, dsh, codex, ai-agents, mini-games, indie-game, local-first, playable-ads, wechat-minigame, deepseek, agent-skills, vibe-coding, claude-code, ai-game-generator, deepseek-harness | 3,995 | 605 |
+| [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies... | Python | machine-learning, assembly, x86-64, osdev, transformer, avx2, nasm, bare-metal, llm, qwen | 3,985 | 614 |
+| [Reukix/Reloc](https://github.com/Reukix/Reloc) | iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) | Swift |  | 3,867 | 947 |
+| [fxceless/victory-fork](https://github.com/fxceless/victory-fork) | Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files. | Rust |  | 3,397 | 1,000 |
+| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. | Python | python, cli, privacy, mcp, personal-data, gdpr, privacy-tools, opt-out, lgpd, data-deletion, ccpa, pipeda, mcp-server, data-brokers | 2,933 | 302 |
+| [Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) | Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications. | C# | desktop-app, windows, customization, dotnet, desktop, transparency, win32, backdrop, acrylic, fluent-design, windows-11, xaml-islands, winui, mica, windows-customization | 1,921 | 1 |
+| [quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) | Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface. | Python | windows, linux, open-source, pdf, gtk, python3, gtk3, desktop-application, document-management, pdf-manipulation, pdf-merger, pdf-tools, document-editor, pdf-splitter, pdf-editor, pdf-organizer | 1,888 | 0 |
+| [ZigZagBoi1/ScarlettPort](https://github.com/ZigZagBoi1/ScarlettPort) | the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files. - ZigZagBoi1/ScarlettPort | Rust | windows, rust, amd, xbox, nvidia, d3d12, game-port, directx12, victory, compatibility-layer, dxil, pc-port, xbox-series-x, xbox-series-s, native-port, shader-translation, shader-recompiler | 1,791 | 245 |
+| [hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) | Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions. | Haskell | windows, macos, linux, productivity, open-source, keyboard, automation, haskell, customization, cross-platform, configuration, keyboard-layout, desktop, keybindings, keyboard-remapping, key-mapping | 1,778 | 0 |
+| [Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer) | Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback. | C++ | windows, linux, c-plus-plus, slideshow, qt, video, cross-platform, webm, image-processing, image-editor, qt5, desktop-application, image-viewer, libmpv, photo-viewer, image-browser, webm-support, qt6 | 1,765 | 1 |
+| [mist-8659/windows-mouse-keyboard-sharing-kvm](https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm) | Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers. | C++ | desktop-app, windows, macos, linux, productivity, open-source, keyboard, c-plus-plus, clipboard, qt, remote-control, networking, cross-platform, desktop, mouse, kvm, multi-monitor, mouse-sharing, keyboard-sharing, input-sharing | 1,688 | 2 |
+| [riveran0226/windows-explorer-blur-mica](https://github.com/riveran0226/windows-explorer-blur-mica) | Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects. | C++ | windows, shell, customization, cpp, desktop, themes, personalization, blur, explorer, user-interface, windows10, transparency, dark-mode, acrylic, windows-explorer, mica, desktop-customization, windows11 | 1,688 |  |
+| [flint63-code/gitdesk-windows](https://github.com/flint63-code/gitdesk-windows) | Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more. | C# | github, git, git-lfs, windows, ssh, productivity, open-source, gui, gitlab, cross-platform, dotnet, version-control, bitbucket, desktop, gitea, developer-tools, git-client, git-workflow, git-gui | 1,570 |  |
+| [nocta1554/windows-video-downloader-gui](https://github.com/nocta1554/windows-video-downloader-gui) | Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp. | C++ | audio, windows, open-source, c-plus-plus, gui, downloader, youtube, video, graphical-interface, youtube-dl, video-downloader, desktop-application, youtube-downloader, nana, media-downloader, windows-application, yt-dlp | 1,479 |  |
+| [sol1560/Captae](https://github.com/sol1560/Captae) | Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants | Rust | rust, downloader, mcp, video-downloader, media-library, browser-extension, tauri, yt-dlp | 1,471 |  |
+| [Loris-593/notebook-fan-control-windows](https://github.com/Loris-593/notebook-fan-control-windows) | Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management. | C# | windows, linux, c-sharp, open-source, performance, hardware, dotnet, notebook, fan-control, mono, temperature, desktop-application, computer, laptop, system-monitoring, fan-speed-control | 1,456 |  |
+| [leaf7684/windows-modern-media-player](https://github.com/leaf7684/windows-modern-media-player) | Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture. | C# | desktop-app, windows, open-source, player, streaming, csharp, multimedia, video-player, dotnet, uwp, chromecast, windows-10, audio-player, media-player, subtitles, vlc, libvlc, picture-in-picture, windows-11, libvlcsharp | 1,351 |  |
+| [Ash793318/windows-hardware-monitor](https://github.com/Ash793318/windows-hardware-monitor) | Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance. | C# | windows, open-source, performance, opensource, cpu, monitor, monitoring, system, hardware, dotnet, gpu, desktop, temperature, desktop-application, free, hacktoberfest, system-monitor, system-monitoring, hardware-monitoring, libre-hardware-monitor | 1,344 |  |
+| [Red2076-arch/waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows) | Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks. | C++ | windows, macos, linux, machine-learning, computer-vision, deep-learning, amd, gpu, vulkan, image-processing, intel, waifu2x, artificial-intelligence, nvidia, super-resolution, denoising, image-enhancement, ncnn, image-upscaling | 1,337 |  |
